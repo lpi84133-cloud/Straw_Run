@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark tone taken from the grassy corners of the app icon. Used as the
+         adaptive-icon / Android 12+ splash background so the icon and the
+         splash match the launcher icon on the home screen. -->
+    <color name="launch_bg">#1F5130</color>
+</resources>
